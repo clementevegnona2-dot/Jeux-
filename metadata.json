@@ -1,0 +1,5 @@
+{
+  "name": "Jeu de Puzzle du Singe",
+  "description": "Un jeu de puzzle d'images amusant et stimulant où vous reconstituez une image d'un singe. Choisissez votre difficulté et essayez de résoudre le puzzle le plus rapidement possible !",
+  "requestFramePermissions": []
+}
